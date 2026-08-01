@@ -1,0 +1,8 @@
+/node_modules
+/coverage
+.DS_Store
+*.pem
+npm-debug.log*
+.env*
+/gh-pages/
+/outputs/
